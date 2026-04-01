@@ -1,0 +1,9 @@
+User-agent: feed
+Disallow: /
+Disallow: /cgi-bin/
+User-agent: Yandex
+Disallow: /
+User-agent: Baiduspider
+Disallow: /
+User-agent: Slurp
+Disallow: /
